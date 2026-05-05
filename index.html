@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="路兴锋 - 京东采销 / 电商运营方向个人简历展示页">
+  <title>路兴锋 | 京东采销 / 电商运营</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070a12;
+      --panel: rgba(15, 23, 42, 0.78);
+      --panel-strong: rgba(20, 31, 54, 0.92);
+      --line: rgba(125, 211, 252, 0.2);
+      --text: #eef6ff;
+      --muted: #a7b7ca;
+      --subtle: #6f8298;
+      --cyan: #49d7ff;
+      --green: #6ef0b8;
+      --gold: #ffd166;
+      --blue: #7aa7ff;
+      --danger: #ff8fbb;
+      --shadow: 0 24px 70px rgba(0, 0, 0, 0.34);
+      --radius: 8px;
+      font-family: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      background:
+        linear-gradient(135deg, rgba(73, 215, 255, 0.12) 0 1px, transparent 1px 18px),
+        linear-gradient(225deg, rgba(255, 209, 102, 0.08) 0 1px, transparent 1px 22px),
+        linear-gradient(180deg, #060914 0%, #10111b 46%, #060810 100%);
+      letter-spacing: 0;
+    }
+
+    body::before {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      content: "";
+      background-image:
+        linear-gradient(rgba(125, 211, 252, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(125, 211, 252, 0.07) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.72), transparent 78%);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 28px 0 56px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 12px 0;
+      margin-bottom: 28px;
+      backdrop-filter: blur(18px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      font-weight: 700;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 36px;
+      height: 36px;
+      place-items: center;
+      border: 1px solid rgba(73, 215, 255, 0.4);
+      border-radius: var(--radius);
+      color: var(--cyan);
+      background: rgba(73, 215, 255, 0.08);
+      box-shadow: 0 0 28px rgba(73, 215, 255, 0.22);
+      flex: 0 0 auto;
+    }
+
+    .brand span:last-child {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .nav {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav a {
+      padding: 8px 10px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 13px;
+      transition: 0.2s ease;
+    }
+
+    .nav a:hover {
+      border-color: var(--line);
+      color: var(--text);
+      background: rgba(73, 215, 255, 0.08);
+    }
+
+    .hero {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) 360px;
+      gap: 28px;
+      align-items: stretch;
+      min-height: 520px;
+      padding: 38px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, rgba(9, 18, 34, 0.94), rgba(10, 18, 33, 0.66)),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='540' viewBox='0 0 900 540'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop stop-color='%2349d7ff' stop-opacity='.36'/%3E%3Cstop offset='.52' stop-color='%236ef0b8' stop-opacity='.16'/%3E%3Cstop offset='1' stop-color='%237aa7ff' stop-opacity='.28'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='900' height='540' fill='%23060a14'/%3E%3Cg fill='none' stroke='url(%23g)' stroke-width='1.2'%3E%3Cpath d='M72 438 C182 326 284 314 404 208 S650 104 828 74'/%3E%3Cpath d='M48 364 C170 296 260 292 404 226 S672 160 850 184'/%3E%3Cpath d='M108 468 C242 402 304 338 468 318 S724 314 856 252'/%3E%3Cpath d='M132 112 L246 192 L368 144 L512 246 L658 164 L804 250'/%3E%3Cpath d='M150 316 L266 268 L392 312 L512 220 L676 294 L790 204'/%3E%3C/g%3E%3Cg fill='%2349d7ff' fill-opacity='.75'%3E%3Ccircle cx='132' cy='112' r='4'/%3E%3Ccircle cx='246' cy='192' r='4'/%3E%3Ccircle cx='368' cy='144' r='4'/%3E%3Ccircle cx='512' cy='246' r='4'/%3E%3Ccircle cx='658' cy='164' r='4'/%3E%3Ccircle cx='804' cy='250' r='4'/%3E%3C/g%3E%3Cg fill='%236ef0b8' fill-opacity='.65'%3E%3Ccircle cx='150' cy='316' r='4'/%3E%3Ccircle cx='266' cy='268' r='4'/%3E%3Ccircle cx='392' cy='312' r='4'/%3E%3Ccircle cx='676' cy='294' r='4'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: cover;
+      background-position: center;
+      box-shadow: var(--shadow);
+    }
+
+    .hero::after {
+      position: absolute;
+      inset: auto 0 0;
+      height: 4px;
+      content: "";
+      background: linear-gradient(90deg, var(--cyan), var(--green), var(--blue));
+    }
+
+    .hero-copy,
+    .hero-panel {
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 10px;
+      border: 1px solid rgba(110, 240, 184, 0.26);
+      border-radius: 999px;
+      color: var(--green);
+      background: rgba(110, 240, 184, 0.08);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 26px 0 12px;
+      font-size: clamp(44px, 7vw, 86px);
+      line-height: 0.94;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--cyan);
+      font-size: clamp(20px, 3vw, 34px);
+      font-weight: 800;
+    }
+
+    .summary {
+      max-width: 720px;
+      margin: 26px 0 0;
+      color: #d3e4f5;
+      font-size: 17px;
+      line-height: 1.85;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 16px;
+      border: 1px solid rgba(73, 215, 255, 0.4);
+      border-radius: var(--radius);
+      color: var(--text);
+      background: rgba(73, 215, 255, 0.12);
+      font-weight: 700;
+      transition: 0.2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      background: rgba(73, 215, 255, 0.2);
+      box-shadow: 0 12px 28px rgba(73, 215, 255, 0.18);
+    }
+
+    .button.secondary {
+      border-color: rgba(255, 209, 102, 0.34);
+      background: rgba(255, 209, 102, 0.1);
+    }
+
+    .button.ghost {
+      border-color: rgba(110, 240, 184, 0.3);
+      background: rgba(110, 240, 184, 0.08);
+    }
+
+    .hero-panel {
+      align-self: center;
+      display: grid;
+      gap: 16px;
+      padding: 22px;
+      border: 1px solid rgba(125, 211, 252, 0.25);
+      border-radius: var(--radius);
+      background: rgba(8, 13, 24, 0.72);
+      backdrop-filter: blur(16px);
+    }
+
+    .resume-preview {
+      margin: 0;
+    }
+
+    .resume-preview a {
+      display: block;
+      border: 1px solid rgba(125, 211, 252, 0.24);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.06);
+      transition: 0.2s ease;
+    }
+
+    .resume-preview a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 34px rgba(0, 0, 0, 0.28);
+    }
+
+    .resume-preview img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1.42;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .resume-preview figcaption {
+      margin-top: 8px;
+      color: var(--subtle);
+      font-size: 12px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .metric {
+      min-height: 102px;
+      padding: 14px;
+      border: 1px solid rgba(125, 211, 252, 0.18);
+      border-radius: var(--radius);
+      background: rgba(15, 23, 42, 0.64);
+    }
+
+    .metric strong {
+      display: block;
+      color: var(--text);
+      font-size: 24px;
+      line-height: 1.1;
+    }
+
+    .metric span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .contact-box {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(125, 211, 252, 0.18);
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .section {
+      padding-top: 58px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(24px, 3vw, 34px);
+      letter-spacing: 0;
+    }
+
+    .section-note {
+      max-width: 520px;
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+      text-align: right;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .highlight,
+    .skill,
+    .timeline-item,
+    .project {
+      border: 1px solid rgba(125, 211, 252, 0.2);
+      border-radius: var(--radius);
+      background: var(--panel);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.22);
+    }
+
+    .highlight {
+      min-height: 142px;
+      padding: 18px;
+    }
+
+    .highlight .tag {
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .highlight strong {
+      display: block;
+      margin-top: 10px;
+      font-size: 22px;
+      line-height: 1.28;
+    }
+
+    .highlight p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      line-height: 1.65;
+      font-size: 14px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .skill {
+      padding: 20px;
+    }
+
+    .skill h3,
+    .project h3,
+    .timeline-item h3 {
+      margin: 0;
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+
+    .skill p {
+      margin: 12px 0 0;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 14px;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 190px minmax(0, 1fr);
+      gap: 22px;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .timeline-item::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      content: "";
+      background: linear-gradient(var(--cyan), var(--green));
+    }
+
+    .time {
+      color: var(--green);
+      font-weight: 800;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .role-line {
+      margin-top: 8px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .bullets {
+      display: grid;
+      gap: 8px;
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+      color: #cfe0f1;
+      line-height: 1.72;
+    }
+
+    .bullets li {
+      position: relative;
+      padding-left: 18px;
+    }
+
+    .bullets li::before {
+      position: absolute;
+      top: 0.75em;
+      left: 0;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      content: "";
+      background: var(--cyan);
+      box-shadow: 0 0 16px rgba(73, 215, 255, 0.72);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .project {
+      padding: 20px;
+    }
+
+    .project-meta {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 12px 0 0;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 26px;
+      padding: 0 9px;
+      border: 1px solid rgba(125, 211, 252, 0.22);
+      border-radius: 999px;
+      color: var(--muted);
+      background: rgba(73, 215, 255, 0.07);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .project .bullets {
+      font-size: 14.5px;
+    }
+
+    .education {
+      display: grid;
+      gap: 14px;
+    }
+
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-top: 58px;
+      padding: 22px 0 0;
+      border-top: 1px solid rgba(125, 211, 252, 0.18);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 920px) {
+      .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+        position: static;
+      }
+
+      .nav {
+        justify-content: flex-start;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 28px;
+      }
+
+      .hero-panel {
+        align-self: stretch;
+      }
+
+      .highlights,
+      .projects,
+      .skills {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .section-head {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .section-note {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        width: min(100% - 24px, 1120px);
+        padding-top: 14px;
+      }
+
+      .nav {
+        display: none;
+      }
+
+      .hero {
+        padding: 22px;
+      }
+
+      .summary {
+        font-size: 15px;
+      }
+
+      .metric-grid,
+      .highlights,
+      .projects,
+      .skills {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .footer {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media print {
+      :root {
+        color-scheme: light;
+      }
+
+      body {
+        color: #111827;
+        background: #ffffff;
+      }
+
+      body::before,
+      .topbar,
+      .hero-actions {
+        display: none;
+      }
+
+      .page {
+        width: 100%;
+        padding: 0;
+      }
+
+      .hero,
+      .highlight,
+      .skill,
+      .timeline-item,
+      .project {
+        border-color: #d1d5db;
+        color: #111827;
+        background: #ffffff;
+        box-shadow: none;
+      }
+
+      .summary,
+      .skill p,
+      .role-line,
+      .bullets,
+      .section-note,
+      .contact-box,
+      .footer {
+        color: #374151;
+      }
+
+      .section {
+        padding-top: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar" aria-label="页面导航">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark">LX</span>
+        <span>路兴锋 | 电商运营简历</span>
+      </a>
+      <nav class="nav" aria-label="简历章节">
+        <a href="#value">核心优势</a>
+        <a href="#skills">技能能力</a>
+        <a href="#experience">经历</a>
+        <a href="#projects">项目</a>
+        <a href="#education">教育</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <span class="eyebrow">JD Category Buyer / E-commerce Operations</span>
+        <h1>路兴锋</h1>
+        <p class="subtitle">京东采销（电商运营）方向</p>
+        <p class="summary">
+          具备电商店铺实操、跨境平台运营、采购跟进与渠道商品运营经历，长期围绕商品上架、选品定价、内容制作、订单履约、数据复盘和供应链协同推进业务。擅长用 Excel 与 AI 工具提升运营效率，能够在商品规划、页面转化、采销协同和经营复盘中快速落地。
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="mailto:luxingfeng02@icloud.com">联系邮箱</a>
+          <a class="button secondary" href="assets/luxingfeng-cv.pdf" download="路兴锋CV.pdf">下载 PDF 简历</a>
+          <a class="button ghost" href="https://github.com/luxingfeng02-droid" target="_blank" rel="noreferrer">GitHub 主页</a>
+        </div>
+      </div>
+
+      <aside class="hero-panel" aria-label="关键数据">
+        <figure class="resume-preview">
+          <a href="assets/luxingfeng-cv.pdf" target="_blank" rel="noreferrer" aria-label="打开 PDF 简历预览">
+            <img src="assets/resume-preview.png" alt="路兴锋 PDF 简历首页预览">
+          </a>
+          <figcaption>点击预览图可打开完整版 PDF 简历</figcaption>
+        </figure>
+        <div class="metric-grid">
+          <div class="metric">
+            <strong>2000+</strong>
+            <span>个人电商成交笔数</span>
+          </div>
+          <div class="metric">
+            <strong>10万+</strong>
+            <span>多平台经营收益</span>
+          </div>
+          <div class="metric">
+            <strong>50+</strong>
+            <span>服饰商品上新参与</span>
+          </div>
+          <div class="metric">
+            <strong>7.0</strong>
+            <span>雅思成绩，具备英文学习经历</span>
+          </div>
+        </div>
+        <div class="contact-box">
+          <span>邮箱：luxingfeng02@icloud.com</span>
+          <span>GitHub：luxingfeng02-droid</span>
+          <span>目标岗位：京东采销 / 电商运营 / 商品运营</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="value">
+      <div class="section-head">
+        <h2>核心优势</h2>
+        <p class="section-note">围绕京东采销关注的商品、价格、供应链、数据和转化，把经历转化为可验证的岗位能力。</p>
+      </div>
+      <div class="highlights">
+        <article class="highlight">
+          <span class="tag">商品经营</span>
+          <strong>选品、上架、定价与内容优化</strong>
+          <p>覆盖淘宝、闲鱼、小红书、跨境模拟平台和服饰店铺，熟悉商品发布与卖点包装。</p>
+        </article>
+        <article class="highlight">
+          <span class="tag">数据复盘</span>
+          <strong>Excel 驱动运营判断</strong>
+          <p>可搭建台账、透视表和复盘简表，围绕销售、库存、ROI、转化与利润进行分析。</p>
+        </article>
+        <article class="highlight">
+          <span class="tag">采销协同</span>
+          <strong>采购、交付、库存与成本意识</strong>
+          <p>具备供应商建档、报价核对、交付跟进、订单履约和库存补货相关经验。</p>
+        </article>
+        <article class="highlight">
+          <span class="tag">AI 提效</span>
+          <strong>内容生产与运营表格自动化</strong>
+          <p>使用 AI 辅助标题卖点、宣传图、视频素材、PPT 汇报和数据字段设计。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-head">
+        <h2>技能能力</h2>
+        <p class="section-note">兼具电商运营基础、数据分析能力、AI 工具使用和视觉内容制作能力。</p>
+      </div>
+      <div class="skills">
+        <article class="skill">
+          <h3>语言能力</h3>
+          <p>雅思 7.0；CET-6 519；硕士阶段具备全英文授课学习经历；普通话二级甲等。</p>
+        </article>
+        <article class="skill">
+          <h3>办公与数据分析</h3>
+          <p>熟练使用 MS Office，擅长 Excel 数据整理、函数应用、透视表、台账搭建及运营数据复盘。</p>
+        </article>
+        <article class="skill">
+          <h3>AI 工具应用</h3>
+          <p>熟练使用 ChatGPT、Gemini、ChatGPT Image、Nanobanana 等工具，辅助完成商品文案、宣传图、短视频、Excel 字段设计、数据复盘和 PPT 商业汇报。</p>
+        </article>
+        <article class="skill">
+          <h3>数据与专业软件</h3>
+          <p>掌握 Python、SQL、SPSS、Stata，具备基础数据清洗、统计分析和实证研究能力。</p>
+        </article>
+        <article class="skill">
+          <h3>内容与视觉工具</h3>
+          <p>掌握 Photoshop、Pr、XMind、Visio，可完成商品海报、展示视频、思维导图及活动复盘材料制作。</p>
+        </article>
+        <article class="skill">
+          <h3>岗位关键词</h3>
+          <p>电商运营、商品运营、采销协同、供应商管理、选品定价、库存周转、广告投放、经营复盘。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-head">
+        <h2>工作与实践经历</h2>
+        <p class="section-note">按业务含金量和岗位相关度突出个人创业、电商运营、采购与渠道商品经验。</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="time">2021.09 - 至今</div>
+          <div>
+            <h3>淘宝千牛 / 闲鱼 / 小红书</h3>
+            <div class="role-line">电商店铺运营负责人（个人创业）</div>
+            <ul class="bullets">
+              <li>围绕大学生竞赛备赛需求，自主整理商业策划、创新创业等资料，通过淘宝千牛完成标题、封面、详情页和价格设置；借助 ChatGPT 梳理搜索词与卖点，并用 Excel 记录订单、利润和用户来源，累计实现 2000+ 笔成交。</li>
+              <li>同步运营淘宝、闲鱼和小红书，针对不同平台用户习惯调整商品标题、发布话术和展示重点；汇总咨询量、成交量和利润情况，在低广告投入下累计获得 10 万元+经营收益。</li>
+              <li>负责商品封面、宣传图、详情页及介绍视频制作，使用 AI 工具生成图文素材，并结合浏览、咨询和成交反馈持续优化商品展示质感与转化效率。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="time">2025.03 - 2025.08</div>
+          <div>
+            <h3>泰安东升服装有限公司</h3>
+            <div class="role-line">电商运营实习生</div>
+            <ul class="bullets">
+              <li>协助完成商品标题、主图、详情页、尺码信息和价格设置；利用 Excel 整理款式、颜色、库存及售价数据，累计参与 50+ 款服饰商品上新。</li>
+              <li>负责服装商品宣传图和展示视频制作，使用 Photoshop、Nanobanana 等工具突出服装版型、穿搭场景和核心卖点；累计完成 100+ 张宣传图及 20+ 条展示视频。</li>
+              <li>协助统计商品浏览、咨询、成交、退换货等运营数据，完成 10+ 份运营简表，为补货和内容优化提供参考。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="time">2024.02 - 2024.06</div>
+          <div>
+            <h3>台湾长威电子有限公司</h3>
+            <div class="role-line">采购实习生</div>
+            <ul class="bullets">
+              <li>围绕电子元器件及生产辅料采购需求，协助收集潜在供应商资料，从产品型号、供货能力、报价、交期等维度初筛，累计整理 30+ 家供应商基础信息。</li>
+              <li>协助整理报价单、规格参数、采购数量和交付周期，利用 Excel 函数完成价格、交期和数量核对，累计核对 100+ 条采购物料信息。</li>
+              <li>协助跟进物料发货、到货和异常反馈，通过 Excel 建立交付进度表，累计跟进 30+ 批次物料交付。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="time">2023.06 - 2023.09</div>
+          <div>
+            <h3>山东震东商贸有限公司</h3>
+            <div class="role-line">渠道商品运营实习生</div>
+            <ul class="bullets">
+              <li>协助整理商品名称、规格型号、进货价、销售价和库存数量等信息，建立商品台账，累计维护 80+ 条商品信息。</li>
+              <li>协助跟进客户下单、库存确认、发货安排和回款记录等流程，累计跟进 50+ 笔客户订单。</li>
+              <li>按周整理不同商品销量、库存变动和客户采购频次，利用 Excel 透视表汇总畅销品、滞销品和库存周转情况，累计完成 10+ 份销售简表。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="time">2020.09 - 2020.11</div>
+          <div>
+            <h3>杭州娃哈哈集团有限公司</h3>
+            <div class="role-line">校园营销运营实习生</div>
+            <ul class="bullets">
+              <li>协助策划并执行校园试饮、社团合作和线下摊位活动，累计举办 3 场校园推广活动，1000+ 名学生用户参与。</li>
+              <li>制作朋友圈、小红书和社群推广文案、宣传图和短视频，累计发布 20+ 条宣传内容。</li>
+              <li>活动后整理试饮人数、咨询量、转化反馈和用户偏好，累计完成 5 份活动复盘表。</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-head">
+        <h2>项目经历</h2>
+        <p class="section-note">展示运营决策、跨境平台、商业策划、供应链履约和行业研究能力。</p>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <h3>全国高校商业精英挑战赛国际贸易竞赛“敏学杯”电商运营</h3>
+          <div class="project-meta">
+            <span class="chip">2026.01 - 2026.04</span>
+            <span class="chip">电商模拟运营</span>
+          </div>
+          <ul class="bullets">
+            <li>围绕女装、电子产品/手机配件、宠物用品等类目开展选品、定价、商品发布和广告投放，提升商品规划与转化判断能力。</li>
+            <li>处理订单、问卷、物流记录及社媒投放数据，完成销售额、ROI、CPM、NPS、库存周转和客户生命周期分析，并输出优化建议。</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <h3>亚马逊 / 阿里国际站 / Shopee 跨境电商店铺运营</h3>
+          <div class="project-meta">
+            <span class="chip">2022.09 - 2023.11</span>
+            <span class="chip">跨境电商</span>
+          </div>
+          <ul class="bullets">
+            <li>基于模拟平台完成 Amazon、阿里国际站、Shopee 店铺基础设置，累计完成 3 个平台店铺搭建和 20+ 个商品维护。</li>
+            <li>围绕平台用户特征模拟制定定价、促销、广告投放和客户沟通策略，累计输出 5 份运营优化方案。</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <h3>国家级大学生创新训练计划</h3>
+          <div class="project-meta">
+            <span class="chip">2022.09 - 2023.11</span>
+            <span class="chip">项目负责人</span>
+          </div>
+          <ul class="bullets">
+            <li>围绕农业采摘人工成本高、效率不稳定和果实损伤率高等痛点，累计整理 30+ 份调研信息，为产品定位和创业方案设计提供依据。</li>
+            <li>参与商业计划书撰写，提出“设备销售 + 租赁服务 + 售后维护”的商业模式，协助完成路演 PPT 及答辩材料，推动项目获国家级立项。</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <h3>全国大学生电子商务“创新、创意及创业”挑战赛</h3>
+          <div class="project-meta">
+            <span class="chip">2022.10 - 2023.02</span>
+            <span class="chip">项目负责人</span>
+          </div>
+          <ul class="bullets">
+            <li>参与工厂寻源、报价沟通、原材料采购、生产排期和物流发货等流程，累计完成 10+ 轮经营决策与订单履约模拟。</li>
+            <li>围绕产品定价、库存补货、报关流程、广告投放和利润测算进行决策，结合经营结果提出 5 项优化建议。</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <h3>RCEP 对中国汽车出口贸易影响研究</h3>
+          <div class="project-meta">
+            <span class="chip">2023.10 - 2024.06</span>
+            <span class="chip">独立研究负责人</span>
+          </div>
+          <ul class="bullets">
+            <li>收集中国对 RCEP 成员国汽车出口额、出口数量、市场规模等数据，利用 Excel 完成清洗、汇总和趋势对比。</li>
+            <li>从关税减让、市场开放和区域供应链协同角度分析政策作用机制，提升行业研究、政策解读和市场判断能力。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-head">
+        <h2>教育经历</h2>
+        <p class="section-note">管理类商务基础叠加电子信息硕士背景，适配电商平台、数智化运营和供应链相关岗位。</p>
+      </div>
+      <div class="education">
+        <article class="timeline-item">
+          <div class="time">2025.09 - 2027.06</div>
+          <div>
+            <h3>香港城市大学（QS 63）</h3>
+            <div class="role-line">电子信息类（生物医学工程）｜硕士</div>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="time">2020.09 - 2024.06</div>
+          <div>
+            <h3>山东科技大学</h3>
+            <div class="role-line">经济管理类（国际商务）｜学士</div>
+            <ul class="bullets">
+              <li>主修课程：电子商务、跨境电商、国际市场营销、供应链管理、商务谈判、国际贸易、Excel 商务数据处理与分析。</li>
+              <li>荣誉奖项：GPA 88.29/100（专业排名前 5%）；获“优秀毕业生”“三好学生”“优秀学生干部”“优秀学生标兵”等荣誉称号；山东省优秀本科毕业论文；连续三年获校一等奖学金；获得 5 项国家级比赛奖项、14 项省级比赛奖项。</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>路兴锋 | 京东采销（电商运营）方向</span>
+      <span>luxingfeng02@icloud.com · github.com/luxingfeng02-droid</span>
+    </footer>
+  </main>
+</body>
+</html>
